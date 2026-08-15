@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Adit Kashyap</title>
+  <meta name="description" content="Personal projects and builds by Adit Kashyap: Law101, Jarvis Finance, and Adaptive Second Brain AI.">
+  
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- 1. Top macOS Menu Bar -->
+  <header class="top-menubar">
+    <div class="menubar-left">
+      <button class="menu-btn apple-logo" aria-label="Apple Menu"></button>
+      <button class="menu-btn app-name">Adit Kashyap</button>
+      <button class="menu-btn">File</button>
+      <button class="menu-btn">Edit</button>
+      <button class="menu-btn">View</button>
+      <button class="menu-btn">Window</button>
+      <button class="menu-btn">Help</button>
+    </div>
+    <div class="menubar-right">
+      <button class="status-item" id="themeToggleBtn" title="Toggle Theme">
+        <svg class="status-icon" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
+      </button>
+      <span class="status-item" id="currentTime">Fri 4:30 PM</span>
+    </div>
+  </header>
+
+  <!-- 2. Main macOS Window Viewport -->
+  <div class="wrap window-viewport">
+    <div class="window">
+      
+      <!-- Window Titlebar -->
+      <div class="menubar window-header">
+        <div class="traffic-lights">
+          <button class="traffic-btn red" aria-label="Close"></button>
+          <button class="traffic-btn yellow" aria-label="Minimize"></button>
+          <button class="traffic-btn green" aria-label="Maximize"></button>
+        </div>
+        
+        <div class="window-title-area">
+          <div class="window-title">Adit Kashyap — Projects.app</div>
+          <div class="window-subtitle">Personal Portfolio &amp; Builds</div>
+        </div>
+
+        <div class="window-actions">
+          <button class="window-tool-btn" id="windowThemeBtn" title="Theme">
+            <svg style="width:14px; height:14px; fill:currentColor;" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Window Layout (Full-Width Content Canvas) -->
+      <div class="app-layout window-body">
+        <main class="sheet content-canvas">
+          <div class="sheet-eyebrow">Portfolio &amp; Builds</div>
+          <h1 class="text-display">Projects</h1>
+          <p class="text-body">
+            Systems, conversational AI tools, and platforms built and designed by <strong>Adit Kashyap</strong>.
+          </p>
+
+          <!-- Category Filter Pills -->
+          <div class="pill-row" id="filterBar" role="tablist">
+            <button class="pill active" data-filter="all">All (3)</button>
+            <button class="pill" data-filter="flagship">Flagship</button>
+            <button class="pill" data-filter="ai">AI &amp; Agents</button>
+            <button class="pill" data-filter="wip">In Development</button>
+          </div>
+
+          <!-- The 3 Projects List -->
+          <div class="card-list" id="projectsContainer">
+
+            <!-- PROJECT 1: LAW101 -->
+            <article class="tile" data-category="flagship">
+              <div class="tile-icon" style="background: linear-gradient(135deg, #2997ff, #0051a8);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+              </div>
+              <div class="tile-content" style="flex: 1;">
+                <div class="tile-meta">Flagship Platform • Legal Tech &amp; Journalism</div>
+                <h3 class="tile-title">Law101</h3>
+                <p class="tile-desc">
+                  An open-access editorial platform and legal explainer engine created to translate complex Indian Supreme Court verdicts, constitutional doctrines, and technology policy into clear, plain-language legal briefs.
+                </p>
+                <div class="pill-row" style="margin: 12px 0 0 0;">
+                  <span class="pill" style="cursor:default;">Static Architecture</span>
+                  <span class="pill" style="cursor:default;">Python CMS</span>
+                  <span class="pill" style="cursor:default;">RSS 2.0</span>
+                  <span class="pill" style="cursor:default;">Constitutional Law</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- PROJECT 2: JARVIS FINANCE -->
+            <article class="tile" data-category="ai">
+              <div class="tile-icon" style="background: linear-gradient(135deg, #30d158, #0b8043);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                  <circle cx="12" cy="12" r="10"/>
+                </svg>
+              </div>
+              <div class="tile-content" style="flex: 1;">
+                <div class="tile-meta">Completed System • Voice &amp; FinTech AI</div>
+                <h3 class="tile-title">Jarvis Finance</h3>
+                <p class="tile-desc">
+                  A personal voice and chat AI assistant built for teenagers and students to manage pocket money, log daily expenses via natural language, track allowances, and develop disciplined savings habits.
+                </p>
+                <div class="pill-row" style="margin: 12px 0 0 0;">
+                  <span class="pill" style="cursor:default;">AI Embed API</span>
+                  <span class="pill" style="cursor:default;">Voice Engine</span>
+                  <span class="pill" style="cursor:default;">Python</span>
+                  <span class="pill" style="cursor:default;">Expense Intelligence</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- PROJECT 3: SECOND BRAIN AI -->
+            <article class="tile" data-category="ai wip">
+              <div class="tile-icon" style="background: linear-gradient(135deg, #af52de, #5856d6);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-5.04zM14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-5.04z"/>
+                </svg>
+              </div>
+              <div class="tile-content" style="flex: 1;">
+                <div class="tile-meta">In Active Development • Cognitive AI</div>
+                <h3 class="tile-title">Second Brain AI</h3>
+                <p class="tile-desc">
+                  An adaptive personal knowledge assistant that learns and molds to your individual writing style, study habits, and research needs. Synthesizes coursework, structures notes, and builds personalized active-recall material.
+                </p>
+                <div class="pill-row" style="margin: 12px 0 0 0;">
+                  <span class="pill" style="cursor:default;">Adaptive Learning</span>
+                  <span class="pill" style="cursor:default;">Knowledge Graph</span>
+                  <span class="pill" style="cursor:default;">Study Co-Pilot</span>
+                  <span class="pill" style="cursor:default;">Tone Adaptation</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Quick Stats Summary -->
+          <div class="stat-grid">
+            <div class="stat-item">
+              <div class="stat-num">3</div>
+              <div class="stat-label">Core Projects</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">1</div>
+              <div class="stat-label">Live Platform</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">2</div>
+              <div class="stat-label">AI Systems</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">100%</div>
+              <div class="stat-label">Custom Built</div>
+            </div>
+          </div>
+
+        </main>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Right-Pinned Floating macOS Dock (Exact Order from Image) -->
+  <div class="dock-wrap">
+    <nav class="dock" aria-label="Personal Portfolio Navigation">
+      
+      <!-- 1. Home -->
+      <a href="index.html" class="dock-item" data-tooltip="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+          <polyline points="9 22 9 12 15 12 15 22"></polyline>
+        </svg>
+      </a>
+
+      <!-- 2. About -->
+      <a href="about.html" class="dock-item" data-tooltip="About">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+          <circle cx="12" cy="7" r="4"></circle>
+        </svg>
+      </a>
+
+      <!-- 3. Experience / Work -->
+      <a href="experience.html" class="dock-item" data-tooltip="Experience">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+          <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+        </svg>
+      </a>
+
+      <!-- 4. Certificates -->
+      <a href="certificates.html" class="dock-item" data-tooltip="Certificates">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="5"></circle>
+          <path d="M8.5 13L6 21l6-3 6 3-2.5-8"></path>
+        </svg>
+      </a>
+
+      <!-- 5. Awards -->
+      <a href="awards.html" class="dock-item" data-tooltip="Awards">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 9H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h2"></path>
+          <path d="M18 9h2a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-2"></path>
+          <path d="M4 22h16"></path>
+          <path d="M10 14.66V17c0 .55-.45 1-1 1H7v4h10v-4h-2c-.55 0-1-.45-1-1v-2.34"></path>
+          <path d="M18 2H6v7a6 6 0 0 0 12 0V2z"></path>
+        </svg>
+      </a>
+
+      <!-- 6. Skills -->
+      <a href="skills.html" class="dock-item" data-tooltip="Skills">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+        </svg>
+      </a>
+
+      <!-- 7. Projects (Active) -->
+      <a href="projects.html" class="dock-item active" data-tooltip="Projects">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+        </svg>
+      </a>
+
+      <!-- 8. Contact -->
+      <a href="contact.html" class="dock-item" data-tooltip="Contact">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+      </a>
+    </nav>
+  </div>
+
+  <!-- JavaScript for Filtering & Theme Toggle -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Theme Toggle
+      const toggleTheme = () => {
+        const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+        const nextTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', nextTheme);
+      };
+
+      document.getElementById('themeToggleBtn')?.addEventListener('click', toggleTheme);
+      document.getElementById('windowThemeBtn')?.addEventListener('click', toggleTheme);
+
+      // 2. Real-time Clock
+      const updateClock = () => {
+        const el = document.getElementById('currentTime');
+        if (!el) return;
+        const now = new Date();
+        el.textContent = now.toLocaleDateString('en-US', { weekday: 'short' }) + ' ' +
+                         now.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', hour12: true });
+      };
+      updateClock();
+      setInterval(updateClock, 30000);
+
+      // 3. Category Pill Filtering
+      const filterButtons = document.querySelectorAll('#filterBar .pill');
+      const tiles = document.querySelectorAll('#projectsContainer .tile');
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          filterButtons.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          const filter = btn.getAttribute('data-filter');
+          tiles.forEach(tile => {
+            const categories = tile.getAttribute('data-category') ? tile.getAttribute('data-category').split(' ') : [];
+            if (filter === 'all' || categories.includes(filter)) {
+              tile.style.display = 'flex';
+            } else {
+              tile.style.display = 'none';
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+# Security & Secret Keys (Prevents leaks)
+.env
+.env.*
+*.key
+*.pem
+*keys*.txt
+jarvis_keys.txt
+secrets.json
+
+# Local Python & Virtual Environments
+venv/
+env/
+__pycache__/
+*.pyc
+node_modules/
+
+# Windows & System Files
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.log

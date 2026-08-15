@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adit Kashyap — Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio of Adit Kashyap: Class 11 Humanities Scholar at DPS Faridabad, Founder of Law101, builder of Jarvis Finance and Adaptive Second Brain AI.">
+  
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- 1. Top macOS Menu Bar -->
+  <header class="top-menubar">
+    <div class="menubar-left">
+      <button class="menu-btn apple-logo" aria-label="Apple Menu"></button>
+      <button class="menu-btn app-name">Adit Kashyap</button>
+      <button class="menu-btn">File</button>
+      <button class="menu-btn">Edit</button>
+      <button class="menu-btn">View</button>
+      <button class="menu-btn">Window</button>
+      <button class="menu-btn">Help</button>
+    </div>
+    <div class="menubar-right">
+      <button class="status-item" id="themeToggleBtn" title="Toggle Theme (T)">
+        <svg class="status-icon" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
+      </button>
+      <span class="status-item" id="currentTime">Fri 4:30 PM</span>
+    </div>
+  </header>
+
+  <!-- 2. Main macOS Window Viewport -->
+  <div class="wrap window-viewport">
+    <div class="window">
+      
+      <!-- Window Titlebar -->
+      <div class="menubar window-header">
+        <div class="traffic-lights">
+          <button class="traffic-btn red" aria-label="Close"></button>
+          <button class="traffic-btn yellow" aria-label="Minimize"></button>
+          <button class="traffic-btn green" aria-label="Maximize"></button>
+        </div>
+        
+        <div class="window-title-area">
+          <div class="window-title">Adit Kashyap — Overview.app</div>
+          <div class="window-subtitle">Faridabad, Delhi NCR • Class 11 Humanities, DPS Sector 19</div>
+        </div>
+
+        <div class="window-actions">
+          <button class="window-tool-btn" id="windowThemeBtn" title="Theme">
+            <svg style="width:14px; height:14px; fill:currentColor;" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Window Layout (Full-Width Content Canvas) -->
+      <div class="app-layout window-body">
+        <main class="sheet content-canvas">
+          
+          <!-- Hero Section -->
+          <div class="sheet-eyebrow">HUMANITIES · LAW · AI SYSTEMS</div>
+          <h1 class="text-display">Adit Kashyap</h1>
+          <p class="text-body" style="max-width: 760px;">
+            Class 11 Humanities Scholar at Delhi Public School, Sector 19 Faridabad. Founder and Editor of <strong>Law101</strong>, building at the intersection of Indian Constitutional Jurisprudence, Civic Advocacy, and Conversational AI assistants.
+          </p>
+
+          <!-- Search Capsule Bar -->
+          <div class="search-field" style="margin-top: 24px; padding: 10px 16px; border-radius: var(--radius-pill); background: var(--system-bg-tertiary); border: 1px solid var(--glass-border);">
+            <svg style="width:18px; height:18px; opacity:0.6; fill:currentColor;" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 14z"/></svg>
+            <input type="text" id="searchInput" placeholder="Search projects, leadership, mentorships, and awards..." style="font-size: 13px;">
+          </div>
+
+          <!-- Category Filter Pills -->
+          <div class="pill-row" id="filterBar" role="tablist" style="margin: 20px 0 28px 0;">
+            <button class="pill active" data-filter="all" style="cursor:pointer;">All Overview</button>
+            <button class="pill" data-filter="projects" style="cursor:pointer;">Projects (3)</button>
+            <button class="pill" data-filter="experience" style="cursor:pointer;">Leadership &amp; Mentorship</button>
+            <button class="pill" data-filter="awards" style="cursor:pointer;">Honors &amp; Certificates</button>
+          </div>
+
+          <!-- Personal Highlights Grid -->
+          <div class="sheet-eyebrow" style="margin-top: 10px;">PORTFOLIO HIGHLIGHTS</div>
+          
+          <div class="card-list" id="contentContainer">
+
+            <!-- 1. Law101 -->
+            <article class="tile" data-category="projects">
+              <div class="tile-icon" style="background: linear-gradient(135deg, #2997ff, #0051a8);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+              </div>
+              <div class="tile-content" style="flex: 1;">
+                <div class="tile-meta" style="color: #2997ff;">FLAGSHIP PLATFORM • Legal Tech &amp; Journalism</div>
+                <h3 class="tile-title">Law101 — Law &amp; Politics, Made Clear</h3>
+                <p class="tile-desc">
+                  An open-access editorial platform and explainer engine created to translate complex Supreme Court verdicts, constitutional doctrines, and digital tech policies into clear, plain-language briefs.
+                </p>
+                <div class="pill-row" style="margin: 12px 0 0 0;">
+                  <span class="pill" style="cursor:default;">Static Architecture</span>
+                  <span class="pill" style="cursor:default;">Python CMS</span>
+                  <span class="pill" style="cursor:default;">Constitutional Law</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. Jarvis Finance -->
+            <article class="tile" data-category="projects">
+              <div class="tile-icon" style="background: linear-gradient(135deg, #30d158, #0b8043);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                  <circle cx="12" cy="12" r="10"/>
+                </svg>
+              </div>
+              <div class="tile-content" style="flex: 1;">
+                <div class="tile-meta" style="color: #30d158;">AI &amp; FINTECH • Completed Build</div>
+                <h3 class="tile-title">Jarvis Finance: Teen Pocket Money AI</h3>
+                <p class="tile-desc">
+                  A personal voice and conversational AI assistant built for students to manage pocket money, log daily expenses via natural language, manage allowances, and build disciplined financial habits.
+                </p>
+                <div class="pill-row" style="margin: 12px 0 0 0;">
+                  <span class="pill" style="cursor:default;">AI Embed API</span>
+                  <span class="pill" style="cursor:default;">Voice Engine</span>
+                  <span class="pill" style="cursor:default;">Python</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. Second Brain AI -->
+            <article class="tile" data-category="projects">
+              <div class="tile-icon" style="background: linear-gradient(135deg, #af52de, #5856d6);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-5.04zM14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-5.04z"/>
+                </svg>
+              </div>
+              <div class="tile-content" style="flex: 1;">
+                <div class="tile-meta" style="color: #af52de;">COGNITIVE AI • In Active Development</div>
+                <h3 class="tile-title">Adaptive Second Brain AI</h3>
+                <p class="tile-desc">
+                  An adaptive knowledge co-pilot that personalizes to the user's authentic writing style, note-taking methods, and study workflows for Humanities and Law coursework.
+                </p>
+                <div class="pill-row" style="margin: 12px 0 0 0;">
+                  <span class="pill" style="cursor:default;">Adaptive Learning</span>
+                  <span class="pill" style="cursor:default;">Knowledge Graph</span>
+                  <span class="pill" style="cursor:default;">Study Co-Pilot</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. Consumer Club Leadership -->
+            <article class="tile" data-category="experience">
+              <div class="tile-icon" style="background: linear-gradient(135deg, #ff9500, #c93b00);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <div class="tile-content" style="flex: 1;">
+                <div class="tile-meta" style="color: #ff9500;">LEADERSHIP • DPS Sector 19 Faridabad</div>
+                <h3 class="tile-title">Secretary, Consumer Club</h3>
+                <p class="tile-desc">
+                  Appointed by Principal Sangeeta Chakravarty. Leading student initiatives on consumer protection roadmaps, redressal filing guides, and legal literacy under the Consumer Protection Act, 2019.
+                </p>
+                <div class="pill-row" style="margin: 12px 0 0 0;">
+                  <span class="pill" style="cursor:default;">Consumer Protection</span>
+                  <span class="pill" style="cursor:default;">Grievance Roadmaps</span>
+                  <span class="pill" style="cursor:default;">School Leadership</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. Supreme Court Law Mentorship -->
+            <article class="tile" data-category="experience">
+              <div class="tile-icon" style="background: linear-gradient(135deg, #2997ff, #0051a8);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                </svg>
+              </div>
+              <div class="tile-content" style="flex: 1;">
+                <div class="tile-meta" style="color: #2997ff;">PROFESSIONAL MENTORSHIP • Supreme Court of India</div>
+                <h3 class="tile-title">Law Programme — Adv. Dhruv Gautam</h3>
+                <p class="tile-desc">
+                  Completed an internship and research training under Advocate on Record Dhruv Gautam (Supreme Court of India), focusing on constitutional bench jurisprudence and statutory interpretation.
+                </p>
+                <div class="pill-row" style="margin: 12px 0 0 0;">
+                  <span class="pill" style="cursor:default;">Supreme Court</span>
+                  <span class="pill" style="cursor:default;">Advocate on Record</span>
+                  <span class="pill" style="cursor:default;">Case Law Research</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 6. Honors & Science Exhibition -->
+            <article class="tile" data-category="awards">
+              <div class="tile-icon" style="background: linear-gradient(135deg, #ffd60a, #b38600);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h2"/>
+                  <path d="M18 9h2a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-2"/>
+                  <path d="M4 22h16"/>
+                  <path d="M10 14.66V17c0 .55-.45 1-1 1H7v4h10v-4h-2c-.55 0-1-.45-1-1v-2.34"/>
+                  <path d="M18 2H6v7a6 6 0 0 0 12 0V2z"/>
+                </svg>
+              </div>
+              <div class="tile-content" style="flex: 1;">
+                <div class="tile-meta" style="color: #ffd60a;">ACADEMIC DISTINCTION • August 2025</div>
+                <h3 class="tile-title">Science Exhibition Certificate of Achievement</h3>
+                <p class="tile-desc">
+                  Awarded for an exemplary research exhibit and presentation at Delhi Public School, Sector 19 Faridabad.
+                </p>
+                <div class="pill-row" style="margin: 12px 0 0 0;">
+                  <span class="pill" style="cursor:default;">DPS Faridabad</span>
+                  <span class="pill" style="cursor:default;">Exhibition Honors</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Section: About Author Spotlight Card -->
+          <div class="tile" style="margin-top: 36px; padding: 28px; background: var(--glass-regular); border: 1px solid var(--glass-border); border-radius: var(--radius-lg);">
+            <div style="flex: 1;">
+              <div class="sheet-eyebrow" style="margin-bottom: 6px;">ABOUT ADIT KASHYAP</div>
+              <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--text-primary); margin-bottom: 8px;">Humanities &amp; Law Scholar</h3>
+              <p class="text-body" style="font-size: 0.92rem; line-height: 1.6; max-width: 650px; margin-bottom: 16px;">
+                Class 11 student at Delhi Public School, Sector 19, Faridabad (CBSE). Mentored by Supreme Court Advocate on Record Dhruv Gautam and CivilsDaily's Saket Jha. Secretary of the Consumer Club and Founder of Law101.
+              </p>
+              <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                <button class="btn btn-primary" id="copyEmailBtn" style="cursor:pointer;">
+                  <svg style="width:14px; height:14px; fill:currentColor;" viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+                  Copy Email
+                </button>
+                <a href="about.html" class="btn btn-secondary" style="text-decoration:none;">View Full Bio ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stats Grid -->
+          <div class="stat-grid">
+            <div class="stat-item">
+              <div class="stat-num">11th</div>
+              <div class="stat-label">Humanities Scholar</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">3</div>
+              <div class="stat-label">Core Projects</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">2</div>
+              <div class="stat-label">Mentorships</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">6</div>
+              <div class="stat-label">Credentials</div>
+            </div>
+          </div>
+
+        </main>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dynamic Toast Notification HUD -->
+  <div id="toastNotification" style="position: fixed; bottom: 32px; left: 50%; transform: translateX(-50%) translateY(100px); opacity: 0; transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1); pointer-events: none; z-index: 9999; background: #14161c; border: 1px solid rgba(255, 255, 255, 0.2); padding: 10px 24px; border-radius: var(--radius-pill); box-shadow: 0 12px 30px rgba(0,0,0,0.5); font-size: 13px; font-weight: 500; color: #ffffff; display: flex; align-items: center; gap: 8px;">
+    ✉️ Email copied to clipboard! (aditkashyap1811@gmail.com)
+  </div>
+
+  <!-- 3. Right-Pinned Floating macOS Dock (Exact 8 Icons) -->
+  <div class="dock-wrap">
+    <nav class="dock" aria-label="Personal Portfolio Navigation">
+      <!-- 1. Home (Active) -->
+      <a href="index.html" class="dock-item active" data-tooltip="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+          <polyline points="9 22 9 12 15 12 15 22"></polyline>
+        </svg>
+      </a>
+
+      <!-- 2. About -->
+      <a href="about.html" class="dock-item" data-tooltip="About">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+          <circle cx="12" cy="7" r="4"></circle>
+        </svg>
+      </a>
+
+      <!-- 3. Experience -->
+      <a href="experience.html" class="dock-item" data-tooltip="Experience">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+          <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+        </svg>
+      </a>
+
+      <!-- 4. Certificates -->
+      <a href="certificates.html" class="dock-item" data-tooltip="Certificates">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="5"></circle>
+          <path d="M8.5 13L6 21l6-3 6 3-2.5-8"></path>
+        </svg>
+      </a>
+
+      <!-- 5. Awards -->
+      <a href="awards.html" class="dock-item" data-tooltip="Awards">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 9H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h2"></path>
+          <path d="M18 9h2a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-2"></path>
+          <path d="M4 22h16"></path>
+          <path d="M10 14.66V17c0 .55-.45 1-1 1H7v4h10v-4h-2c-.55 0-1-.45-1-1v-2.34"></path>
+          <path d="M18 2H6v7a6 6 0 0 0 12 0V2z"></path>
+        </svg>
+      </a>
+
+      <!-- 6. Skills -->
+      <a href="skills.html" class="dock-item" data-tooltip="Skills">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+        </svg>
+      </a>
+
+      <!-- 7. Projects -->
+      <a href="projects.html" class="dock-item" data-tooltip="Projects">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+        </svg>
+      </a>
+
+      <!-- 8. Contact -->
+      <a href="contact.html" class="dock-item" data-tooltip="Contact">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+      </a>
+    </nav>
+  </div>
+
+  <!-- JavaScript for Filtering, Theme Toggle, Copy Email & Shortcuts -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Theme Toggle
+      const toggleTheme = () => {
+        const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+        const nextTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', nextTheme);
+      };
+
+      document.getElementById('themeToggleBtn')?.addEventListener('click', toggleTheme);
+      document.getElementById('windowThemeBtn')?.addEventListener('click', toggleTheme);
+
+      // 2. Real-time Clock
+      const updateClock = () => {
+        const el = document.getElementById('currentTime');
+        if (!el) return;
+        const now = new Date();
+        el.textContent = now.toLocaleDateString('en-US', { weekday: 'short' }) + ' ' +
+                         now.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', hour12: true });
+      };
+      updateClock();
+      setInterval(updateClock, 30000);
+
+      // 3. Category Pill Filtering
+      const filterButtons = document.querySelectorAll('#filterBar .pill');
+      const tiles = document.querySelectorAll('#contentContainer .tile');
+      const searchInput = document.getElementById('searchInput');
+
+      const applyFilters = () => {
+        const activeFilter = document.querySelector('#filterBar .pill.active')?.getAttribute('data-filter') || 'all';
+        const query = (searchInput?.value || '').toLowerCase().trim();
+
+        tiles.forEach(tile => {
+          const categories = tile.getAttribute('data-category') ? tile.getAttribute('data-category').split(' ') : [];
+          const text = tile.textContent.toLowerCase();
+
+          const matchesCategory = activeFilter === 'all' || categories.includes(activeFilter);
+          const matchesSearch = query === '' || text.includes(query);
+
+          if (matchesCategory && matchesSearch) {
+            tile.style.display = 'flex';
+          } else {
+            tile.style.display = 'none';
+          }
+        });
+      };
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          filterButtons.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          applyFilters();
+        });
+      });
+
+      searchInput?.addEventListener('input', applyFilters);
+
+      // 4. Copy Email & Toast HUD
+      const copyBtn = document.getElementById('copyEmailBtn');
+      const toast = document.getElementById('toastNotification');
+
+      copyBtn?.addEventListener('click', () => {
+        navigator.clipboard.writeText('aditkashyap1811@gmail.com').then(() => {
+          if (!toast) return;
+          toast.style.opacity = '1';
+          toast.style.transform = 'translateX(-50%) translateY(0)';
+          setTimeout(() => {
+            toast.style.opacity = '0';
+            toast.style.transform = 'translateX(-50%) translateY(100px)';
+          }, 3000);
+        });
+      });
+
+      // 5. Global Keyboard Navigation
+      window.addEventListener('keydown', e => {
+        if (['INPUT', 'TEXTAREA'].includes(e.target.tagName)) return;
+        const k = e.key.toLowerCase();
+        const map = {
+          '1': 'index.html', '2': 'about.html', '3': 'experience.html',
+          '4': 'certificates.html', '5': 'awards.html', '6': 'skills.html',
+          '7': 'projects.html', '8': 'contact.html',
+          'h': 'index.html', 'a': 'about.html', 'p': 'projects.html', 'c': 'contact.html'
+        };
+        if (map[k]) location.href = map[k];
+        if (k === 't') toggleTheme();
+      });
+    });
+  </script>
+</body>
+</html>
