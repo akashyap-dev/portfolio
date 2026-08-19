@@ -10,11 +10,15 @@
 
   <style>
     .about-layout {
-      display: grid;
-      grid-template-columns: 280px 1fr;
-      gap: 36px;
-      align-items: start;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
       margin-top: 28px;
+    }
+
+    .sheet-eyebrow,
+    .text-display {
+      text-align: center;
     }
 
     .photo-container {
@@ -24,6 +28,7 @@
       border: 1px solid var(--glass-border);
       box-shadow: var(--shadow-md), var(--specular-card);
       background: var(--surface);
+      margin-bottom: 24px;
     }
 
     .profile-photo {
@@ -42,6 +47,9 @@
       display: flex;
       flex-direction: column;
       gap: 16px;
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto;
     }
 
     .about-lead {
@@ -59,6 +67,7 @@
 
     .pill-matrix {
       display: flex;
+      justify-content: center;
       flex-wrap: wrap;
       gap: 8px;
       margin-top: 12px;
@@ -66,16 +75,13 @@
 
     .action-row {
       display: flex;
+      justify-content: center;
       gap: 12px;
       margin-top: 24px;
       flex-wrap: wrap;
     }
 
     @media (max-width: 780px) {
-      .about-layout {
-        grid-template-columns: 1fr;
-        gap: 24px;
-      }
       .profile-photo {
         height: 320px;
       }
@@ -134,13 +140,6 @@
           <h1 class="text-display">About Me</h1>
 
           <div class="about-layout">
-            
-            <!-- Profile Photo Box -->
-            <div class="photo-container">
-              <img src="profile.jpeg" alt="Adit Kashyap" class="profile-photo" onerror="this.src='assets/images/pic hs.jpeg';" />
-            </div>
-
-            <!-- Minimalist Narrative -->
             <div class="about-text">
               <p class="about-lead">
                 I am a Class 11 Humanities student at Delhi Public School, Sector 19 Faridabad with a deep interest in Indian Constitutional Law, public policy, and conversational AI systems.
@@ -154,14 +153,11 @@
                 Beyond legal research, I serve as Secretary of the school Consumer Club and build software prototypes—ranging from <strong>Jarvis Finance</strong> for teen pocket money management to adaptive AI study tools.
               </p>
 
-             
-
               <div class="action-row">
                 <a href="contact.html" class="btn btn-primary" style="text-decoration: none;">Get in Touch ↗</a>
                 <a href="projects.html" class="btn btn-secondary" style="text-decoration: none;">Explore Builds</a>
               </div>
             </div>
-
           </div>
 
         </main>
@@ -175,7 +171,6 @@
       <a class="dock-item" href="index.html" data-tooltip="Home">
         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
       </a>
-      <!-- 2. About (Active) -->
       <a class="dock-item active" href="about.html" data-tooltip="About">
         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
       </a>
